@@ -1,0 +1,31 @@
+YOLO11s summary (fused): 238 layers, 9,415,509 parameters, 0 gradients, 21.3 GFLOPs
+val: Scanning D:\NCKH\Error_RoadSurface\codes\error_RoadSurface\dataset_2\test\labels.cache... 704 images, 0 backgrounds, 0 corrupt: 100%|██████████| 704/704 [00:00<?, ?it/s]
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+Ultralytics 8.3.49 🚀 Python-3.11.11 torch-2.5.0 CUDA:0 (NVIDIA GeForce RTX 4050 Laptop GPU, 6140MiB)
+Setup complete ✅ (20 CPUs, 15.7 GB RAM, 43.1/150.0 GB disk)
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 44/44 [00:08<00:00,  5.47it/s]
+                   all        704       1257       0.81      0.751      0.802      0.401
+       alligator crack        122        181      0.774      0.702      0.721      0.303
+           block crack         31         36      0.862      0.806      0.904      0.502
+        concrete crack        213        335      0.692      0.699      0.722      0.411
+            edge crack         26         26      0.872      0.786      0.825      0.407
+    longitudinal crack        188        289      0.756      0.623      0.702      0.312
+               pothole        142        210      0.896      0.857      0.905      0.481
+             stripping        119        180      0.814      0.783      0.837      0.388
+Speed: 0.4ms preprocess, 7.8ms inference, 0.0ms loss, 0.8ms postprocess per image
+Results saved to my_pr\val
+Preprocess: 0.43210387229919434, Inference: 7.755684581669894, Postprocess: 0.8234845643693751, Total: 9.011273018338462
+

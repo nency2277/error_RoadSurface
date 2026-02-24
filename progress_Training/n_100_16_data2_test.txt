@@ -1,0 +1,12 @@
+                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100%|██████████| 44/44 [00:05<00:00,  7.97it/s]
+                   all        704       1257      0.796      0.706      0.775      0.369
+       alligator crack        122        181      0.736      0.608      0.678      0.277
+           block crack         31         36      0.857      0.778      0.836      0.457
+        concrete crack        213        335      0.687      0.666      0.696      0.379
+            edge crack         26         26      0.938      0.769      0.834       0.35
+    longitudinal crack        188        289      0.741      0.578      0.682      0.286
+               pothole        142        210      0.876      0.814      0.899      0.478
+             stripping        119        180      0.736      0.728        0.8      0.356
+Speed: 0.6ms preprocess, 3.8ms inference, 0.0ms loss, 1.1ms postprocess per image
+Results saved to my_pr\experiment_1_detect_fruits_on_test
+Preprocess: 0.634624876759269, Inference: 3.7937753579833293, Postprocess: 1.061061905188994, Total: 5.489462139931593

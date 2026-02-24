@@ -1,2 +1,12 @@
-progress_Training
+*.pt
+*.h5
+dataset_2/
+my_pr/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
 

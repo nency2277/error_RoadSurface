@@ -29,20 +29,9 @@ Hệ thống **phát hiện và phân loại lỗi mặt đường** sử dụng
 ### Thông tin Dataset (dataset_2)
 **Thư mục:** `dataset_2/` chứa ảnh giao thông để phát hiện lỗi mặt đường
 
-```
-dataset_2/
-├── data.yaml           # YOLO configuration file
-├── images/
-│   ├── train/         # 465 ảnh huấn luyện
-│   ├── val/           # 99 ảnh validation  
-│   └── test/          # 101 ảnh test
-└── labels/            # YOLO format annotations
-    ├── train/
-    ├── val/
-    └── test/
-```
 
-**Thống kê Dataset:**
+
+
 - **Tổng ảnh:** 665 ảnh (465 train + 99 val + 101 test)
 - **Train set:** 465 ảnh (70%)
 - **Validation set:** 99 ảnh (15%)

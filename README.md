@@ -20,7 +20,7 @@ Hệ thống **phát hiện và phân loại lỗi mặt đường** sử dụng
 - **OpenCV**
 - **scikit-learn** 
 - **NumPy**
-- **Python:** 3.11.11
+- **Python:** 3
 
 ---
 
